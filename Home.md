@@ -4,4 +4,4 @@ Welcome to the 90prime-galil-fwgui wiki!
 [Commands to galilserver](High-Level-Commands) 
 
 ## Logs
-[20191105](20191105-log)
+[20191105](20191105)
