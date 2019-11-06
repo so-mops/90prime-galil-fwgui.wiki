@@ -1,6 +1,6 @@
 Welcome to the 90prime-galil-fwgui wiki!
 
-Here you will find all documentation currently done for the 90Prime fw-gui and galilserver.
+Here you will find all documentation done for the 90Prime fw-gui and galilserver. It is a work in progress.
 
 ## Commands
 Currently, only high level commmands to galil server are being documented.
