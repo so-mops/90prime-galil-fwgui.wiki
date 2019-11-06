@@ -1,7 +1,7 @@
 Welcome to the 90prime-galil-fwgui wiki!
 
 ## Commands
-[Commands to galilserver](High-Level-Commands.md) 
+[Commands to galilserver](High-Level-Commands) 
 
 ## Logs
 [20191105]
