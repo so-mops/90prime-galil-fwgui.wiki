@@ -9,6 +9,7 @@ Currently, only high level commmands to galil server are being documented.
 
 ## Logs
 Daily logs of progress and notes.
+* [20191114](20191114)
 * [20191106](20191106)
 * [20191105](20191105)
 * [20191030](20191030)
