@@ -48,10 +48,11 @@ FOCIND
     Maps To     : focind
 
 ALLFOCUS
-    Description : 
-    Arguments   : 
-    Returns     :  
-    Maps To     : setallactvals | focall
+    Description : Moves all 3 actuators by specified amount in relative stepper motor steps
+    Arguments   : relative_move = integer value to move in relative stepper motor steps
+    Returns     : N/A
+    Maps To     : setallactvals
+                  focall
 
 FOCALL
     Description : 
