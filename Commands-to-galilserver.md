@@ -35,10 +35,12 @@ SET
     Returns     :  
     Maps To     : set
 
-FOCUS
-    Description : 
-    Arguments   : 
-    Returns     :  
+FOCUS X Y Z
+    Description : moves all 3 actuators by specified amount in relative stepper motor steps
+    Arguments   : X = integer value of Actuator A steps
+                  Y = integer value of Actuator B steps
+                  Z = integer value of Actuator C steps
+    Returns     : ???
     Maps To     : setactvals | focind
 
 FOCIND
@@ -47,13 +49,12 @@ FOCIND
     Returns     :  
     Maps To     : focind
 
-ALLFOCUS relative_move
+ALLFOCUS X
     Description : Moves all 3 actuators by specified amount in relative stepper motor steps
-    Arguments   : relative_move = integer value to move in relative stepper motor steps
-    Returns     : N/A
-    Maps To     : setallactvals
-                  focall
-    Example     : ALLFOCUS 1234
+    Arguments   : X = integer value to move in relative stepper motor steps
+    Returns     : ???
+    Example     : ALLFOCUS 123
+    Maps To     : setallactvals | focall
 
 FOCALL
     Description : 
@@ -80,9 +81,12 @@ SETALLACTVALS
     Maps To     : setallactvals
 
 SHOWALLLVDTVALS
-    Description : 
-    Arguments   : N/A
-    Returns     :  
+    Description : gets current LVDT A, LVDT B, and LVDT C values
+    Arguments   : None
+    Returns     : "OK: *A*B*C*"
+                  A = value for LVDT A
+                  B = value for LVDT B
+                  C = value for LVDT C
     Maps To     : showalllvdtvals
 
 INITGCAM
@@ -272,9 +276,9 @@ GETAXISIFO
     Maps To     : getaxisinfo
 
 CLIENTDONE
-    Description : 
-    Arguments   : N/A
-    Returns     :  
+    Description : Shutdowns the galilserver
+    Arguments   : None
+    Returns     : ???
     Maps To     : clientdone
 
 ```
