@@ -1,6 +1,14 @@
+### Sending
+* Everything sent must end with "\r\n". 
+* Everything send must be encoded UTF-8. 
+### Receiving 
+* A successful command starts with "OK: ". 
+* An unsuccessful command starts with "?: ". 
+* Responses must be unpacked or decoded. 
+
 ```
 STATUS
-    Description : 
+    Description : Returns 
     Arguments   : N/A
     Returns     : 
     Maps To     : getgalilstatus
