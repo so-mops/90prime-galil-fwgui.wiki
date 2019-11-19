@@ -13,6 +13,7 @@ HOST = '10.30.1.2'
 PORT = 9874
 
 sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+sock.connect((HOST, PORT))
 # returns "OK: Connected to galilserver. Client 1"
 message = sock.recv(1024).decode()
 
