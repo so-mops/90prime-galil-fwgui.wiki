@@ -2,7 +2,8 @@ Welcome to the 90prime-galil-fwgui wiki!
 
 Here you will find all documentation done for the 90Prime fw-gui and galilserver. It is a work in progress.
 
-## Quickstart
+## Quickstart - Talking to galilserver
+**Python 3**
 ```
 import socket
 import sys
